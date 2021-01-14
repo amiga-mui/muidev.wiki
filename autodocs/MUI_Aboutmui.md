@@ -1,6 +1,6 @@
 # Aboutmui.mui
 ## Super class
-[Window.mui](MUI_Window.md)
+[Window.mui](MUI_Window)
 ## Background
 This class can be used to display a MUI about window in MUI applications. Add a
 "Project/About MUI..." menu item and make it do something like this:
@@ -25,11 +25,11 @@ closing itself and will get disposed when the application is removed.
 ## Attributes
 Attribute|Version|ISG|Type
 ---------|-------|---|----
-[MUIA_Aboutmui_Application](MUI_Aboutmui.md/#MUIA_Aboutmui_Application)|V11|I..|`Object *`
+[MUIA_Aboutmui_Application](MUI_Aboutmui/#MUIA_Aboutmui_Application)|V11|I..|`Object *`
 
 ## MUIA_Aboutmui_Application
 ### NAME
-[MUIA_Aboutmui_Application](MUI_Aboutmui.md/#MUIA_Aboutmui_Application) -- V11 [I..], `Object *`, 0x80422523
+[MUIA_Aboutmui_Application](MUI_Aboutmui/#MUIA_Aboutmui_Application) -- V11 [I..], `Object *`, 0x80422523
 
 ### FUNCTION
 Inform the Aboutmui object about the application. If you don't specifiy this,
@@ -42,7 +42,7 @@ responsibility about closing itself to the programmer.
 <td style='text-align: left; vertical-align: top' width='33%'>Copyright &copy 1992-2006 by Stefan Stuntz<br>Copyright &copy 2006-2021 by Thore B&ouml;ckelmann, Jens Maus</TD>
 <td style='text-align: center; vertical-align: top' width='33%'>
 <a href=https://github.com/amiga-mui/muidev>MUI for AmigaOS Homepage</a><br>
-<a href=https://github.com/amiga-mui/muidev/wiki/blob/master/autodocs/autodocs.md>MUI Autodocs Index</a>
+<a href=https://github.com/amiga-mui/muidev/wiki/blob/master/autodocs/autodocs>MUI Autodocs Index</a>
 </td>
 <td style='text-align: right; vertical-align: top' width='33%'>Updated: 14-Jan-2021</td>
 </tr>

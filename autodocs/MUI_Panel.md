@@ -1,20 +1,20 @@
 # Panel.mui
 ## Super class
-[Group.mui](MUI_Group.md)
+[Group.mui](MUI_Group)
 ## Inherited by
-* [Filepanel.mui](MUI_Filepanel.md)
-* [Fontpanel.mui](MUI_Fontpanel.md)
-* [Screenmodepanel.mui](MUI_Screenmodepanel.md)
+* [Filepanel.mui](MUI_Filepanel)
+* [Fontpanel.mui](MUI_Fontpanel)
+* [Screenmodepanel.mui](MUI_Screenmodepanel)
 ## Background
 Panel class is an abstract base class for ASL like selectors.
 ## Methods
 Method|Version
 ------|-------
-[MUIM_Panel_Run](MUI_Panel.md/#MUIM_Panel_Run)|V21
+[MUIM_Panel_Run](MUI_Panel/#MUIM_Panel_Run)|V21
 
 ## MUIM_Panel_Run
 ### NAME
-[MUIM_Panel_Run](MUI_Panel.md/#MUIM_Panel_Run) -- V21, 0x8042d789
+[MUIM_Panel_Run](MUI_Panel/#MUIM_Panel_Run) -- V21, 0x8042d789
 
 ### SYNOPSIS
 `DoMethod(obj, MUIM_Panel_Run, Object *app, Object *win);`
@@ -48,7 +48,7 @@ A boolean value indicating whether "running" the panel succeeded or not.
 <td style='text-align: left; vertical-align: top' width='33%'>Copyright &copy 1992-2006 by Stefan Stuntz<br>Copyright &copy 2006-2021 by Thore B&ouml;ckelmann, Jens Maus</TD>
 <td style='text-align: center; vertical-align: top' width='33%'>
 <a href=https://github.com/amiga-mui/muidev>MUI for AmigaOS Homepage</a><br>
-<a href=https://github.com/amiga-mui/muidev/wiki/blob/master/autodocs/autodocs.md>MUI Autodocs Index</a>
+<a href=https://github.com/amiga-mui/muidev/wiki/blob/master/autodocs/autodocs>MUI Autodocs Index</a>
 </td>
 <td style='text-align: right; vertical-align: top' width='33%'>Updated: 14-Jan-2021</td>
 </tr>
