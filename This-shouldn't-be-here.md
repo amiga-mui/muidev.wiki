@@ -1,1 +1,0 @@
-As a proof of concept, I am posting this to prove I have Wiki editing access.
