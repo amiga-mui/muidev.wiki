@@ -2,7 +2,7 @@ Welcome to the muidev wiki!
 
 Available online Autodocs for public MUI classes
 
-* [muimaster.library](https://github.com/amiga-mui/muidev/wiki/blob/master/muimaster.txt)
+* [muimaster.library](https://github.com/amiga-mui/muidev/blob/master/files/muimaster.txt)
 * [Aboutmui.mui](MUI_Aboutmui)
 * [Application.mui](MUI_Application)
 * [Area.mui](MUI_Area)
