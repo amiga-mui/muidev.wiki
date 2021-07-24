@@ -96,6 +96,6 @@ Finally, NULL is NO valid value for this attribute.
 <a href=https://github.com/amiga-mui/muidev>MUI for AmigaOS Homepage</a><br>
 <a href=https://github.com/amiga-mui/muidev/wiki>MUI for AmigaOS Wiki</a>
 </td>
-<td style='text-align: right; vertical-align: top' width='33%'>Updated: 14-Jan-2021</td>
+<td style='text-align: right; vertical-align: top' width='33%'>Updated: 24-Jul-2021</td>
 </tr>
 </table>

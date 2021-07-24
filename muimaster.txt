@@ -852,8 +852,22 @@ muimaster.library/MUI_Layout
                             (e.g. out of memory), this function returns
                             FALSE.
 
+   NOTES
+       AmigaOS3: the requester images are embedded images in muimaster.library
+       and cannot be changed by the user. bzip2.library is required to
+       uncompress the image data before being able to display them.
+
+       AmigaOS4: the requester images are read from external files. Reading
+       and decoding the images must succeed before being able to display them.
+       These image file is chosen depending on the requester type:
+       MUIV_Requester_Image_Info         SYS:Prefs/Presets/Requester/Info
+       MUIV_Requester_Image_Question     SYS:Prefs/Presets/Requester/Question
+       MUIV_Requester_Image_Warning      SYS:Prefs/Presets/Requester/Warning
+       MUIV_Requester_Image_Error        SYS:Prefs/Presets/Requester/Error
+       MUIV_Requester_Image_InsertDisk   SYS:Prefs/Presets/Requester/InsertDisk
+
    SEE ALSO
-        Area.mui/MUIA_Text_Contents, exec.library/RawDoFmt
+       Area.mui/MUIA_Text_Contents, exec.library/RawDoFmt
 
 muimaster.library/MUI_RequestIDCMP           muimaster.library/MUI_RequestIDCMP
 
