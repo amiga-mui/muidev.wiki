@@ -28,7 +28,7 @@ Attribute|Version|ISG|Type
 [MUIA_String_MaxLen](MUI_String/#MUIA_String_MaxLen)|V4|I.G|`LONG`
 [MUIA_String_Placeholder](MUI_String/#MUIA_String_Placeholder)|V21|ISG|`CONST_STRPTR`
 [MUIA_String_Reject](MUI_String/#MUIA_String_Reject)|V4|ISG|`STRPTR`
-[MUIA_String_Secret](MUI_String/#MUIA_String_Secret)|V4|I.G|`BOOL`
+[MUIA_String_Secret](MUI_String/#MUIA_String_Secret)|V4|ISG|`BOOL`
 
 ## MUIA_String_Accept
 ### NAME
@@ -177,7 +177,7 @@ structures. Please note that these structures might not contain exactly the
 same values that one might expect for an object managed by Intuition. If
 something is missing here or definitely contradicts the way how Intuition
 handles a certain situation then please open an appropriate ticket in MUI's
-bugtracker at https://www.muidev.de/newticket.
+bugtracker at: https://github.com/amiga-mui/muidev/issues
 
 ### SEE ALSO
 intuition/sghooks.h
@@ -308,7 +308,7 @@ String class reject no characters (the default).
 
 ## MUIA_String_Secret
 ### NAME
-[MUIA_String_Secret](MUI_String/#MUIA_String_Secret) -- V4 [I.G], `BOOL`, 0x80428769
+[MUIA_String_Secret](MUI_String/#MUIA_String_Secret) -- V4 [ISG], `BOOL`, 0x80428769
 
 ### FUNCTION
 This attribute causes the string gadget to display only dots instead of the
@@ -325,6 +325,6 @@ real contents. Useful for password requesters.
 <a href=https://github.com/amiga-mui/muidev>MUI for AmigaOS Homepage</a><br>
 <a href=https://github.com/amiga-mui/muidev/wiki>MUI for AmigaOS Wiki</a>
 </td>
-<td style='text-align: right; vertical-align: top' width='33%'>Updated: 24-Jul-2021</td>
+<td style='text-align: right; vertical-align: top' width='33%'>Updated: 11-Oct-2021</td>
 </tr>
 </table>
